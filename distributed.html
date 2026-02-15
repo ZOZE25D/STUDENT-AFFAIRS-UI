@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Affairs Management System - Grades</title>
+    <link rel="icon" href="./images/favicon_clear.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/grade-links.css">
+
+</head>
+
+<body>
+    <!-- Mobile Top Bar -->
+    <nav class="navbar bg-white d-lg-none px-3 shadow-sm">
+        <span class="fw-semibold">Grades - Distributed Computing</span>
+        <button class="btn btn-outline-primary" data-bs-toggle="offcanvas" data-bs-target="#mobileSidebar">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </nav>
+
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar d-none d-lg-flex flex-column">
+        <div class="sidebar-header">
+            <h4 class="logo">AEA</h4>
+        </div>
+
+        <ul class="nav flex-column sidebar-menu">
+            <li class="nav-item"><a class="nav-link " href="./dashboard.html"><i class="fa-solid fa-grip"></i></i>
+                    Dashboard</a>
+            </li>
+            <li class="nav-item"><a class="nav-link " href="./library.html"><i class="fa-solid fa-book"></i>
+                    Library</a></li>
+            <li class="nav-item"><a class="nav-link" href="./account.html"><i class="fa-solid fa-people-line"></i>
+                    Account</a></li>
+            <li class="nav-item"><a class="nav-link" href="#"><i
+                        class="fa-regular fa-calendar-check"></i></i>Attendance</a></li>
+            <li class="nav-item"><a class="nav-link" href="./payment.html"><i class="fa-regular fa-credit-card"></i></i>
+                    Payments</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#"><i class="fa-solid fa-book-journal-whills"></i>Courses</a>
+            </li>
+            <li class="nav-item"><a class="nav-link " href="./schedule.html"><i class="fa-regular fa-clock"></i>
+                    Schedules</a></li>
+            <li class="nav-item"><a class="nav-link" href="#"><i class="fa-regular fa-envelope"></i> Emails</a></li>
+            <li class="nav-item"><a class="nav-link " href="./grades.html"><i class="fa-solid fa-award"></i>
+                    Grades</a></li>
+            <li class="nav-item"><a class="nav-link" href="#"><i class="fa-solid fa-bus-side"></i> Transport</a></li>
+            <li class="nav-item"><a class="nav-link " href="./event.html"><i class="fa-brands fa-eleventy"></i>
+                    Events</a></li>
+            <li class="nav-item"><a class="nav-link " href="./notes.html"><i class="fa-regular fa-note-sticky"></i>
+                    Notes</a></li>
+        </ul>
+
+        <div class="sidebar-footer mt-auto">
+            <a class="nav-link" href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+        </div>
+    </aside>
+
+    <!-- Mobile Offcanvas Sidebar -->
+    <div class="offcanvas offcanvas-start sidebar" tabindex="-1" id="mobileSidebar">
+        <div class="offcanvas-header sidebar-header">
+            <h4 class="logo">AEA</h4>
+            <button class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+
+        <div class="offcanvas-body p-0 d-flex flex-column">
+            <ul class="nav flex-column sidebar-menu">
+                <li class="nav-item">
+                    <a class="nav-link " href="./dashboard.html"><i class="fa-solid fa-grip"></i></i> Dashboard</a>
+                </li>
+                <li class="nav-item"><a class="nav-link " href="./library.html"><i class="fa-solid fa-book"></i>
+                        Library</a></li>
+                <li class="nav-item"><a class="nav-link" href="./account.html"><i class="fa-solid fa-people-line"></i>
+                        Account</a>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="#"><i class="fa-regular fa-calendar-check"></i></i>
+                        Attendance</a></li>
+                <li class="nav-item"><a class="nav-link " href="./payment.html"><i
+                            class="fa-regular fa-credit-card"></i></i>
+                        Payments</a></li>
+                <li class="nav-item"><a class="nav-link" href="#"><i class="fa-solid fa-book-journal-whills"></i>
+                        Courses</a></li>
+                <li class="nav-item"><a class="nav-link " href="./schedule.html"><i class="fa-regular fa-clock"></i>
+                        Schedules</a></li>
+                <li class="nav-item"><a class="nav-link" href="#"><i class="fa-regular fa-envelope"></i> Emails</a></li>
+                <li class="nav-item"><a class="nav-link " href="./grades.html"><i class="fa-solid fa-award"></i>
+                        Grades</a></li>
+                <li class="nav-item"><a class="nav-link" href="#"><i class="fa-solid fa-bus-side"></i> Transport</a>
+                </li>
+                <li class="nav-item"><a class="nav-link " href="./event.html"><i class="fa-brands fa-eleventy"></i>
+                        Events</a></li>
+                <li class="nav-item"><a class="nav-link " href="./notes.html"><i class="fa-regular fa-note-sticky"></i>
+                        Notes</a>
+                </li>
+            </ul>
+
+            <div class="sidebar-footer mt-auto">
+                <a class="nav-link" href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- header -->
+
+    <header class="py-4 pe-4">
+        <div class="content d-flex justify-content-between align-items-center flex-wrap">
+            <!-- welcome-text -->
+            <div class="welcome-text w-75 m-auto  text-center mb-4 mb-lg-0">
+                <p>Welcome to <span>akhbar el youm academy</span></p>
+            </div>
+
+
+            <!-- language&user -->
+            <div class="lang-user d-flex  gap-5">
+                <div class="lang">
+                    <p><i class="fa-solid fa-globe"></i> english</p>
+                </div>
+                <div class="user">
+                    <i class="fa-regular fa-user"></i>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+
+
+    <div class="wrapper">
+
+
+        <section class="marks ">
+
+            <div class="container text-center">
+                <div class="row d-flex align-items-center">
+                    <div class="col-xxl-9 mb-3">
+                        <div class="text-center links p-4">
+                            <div class="button">
+                                <a href="./grades.html">Distributed Computing</a>
+                            </div>
+                        </div>
+
+                        <div class="title text-start container p-4">
+                            <h4>no.of marks</h4>
+                        </div>
+
+                        <div class="table-sec">
+                            <div class="head text-start container pt-3 pb-2">
+                                <p>Showing 1 - 10 of 70 students</p>
+                            </div>
+
+                            <div class="table-responsive">
+                                <table class="table ">
+                                    <thead class="text-start table-light ">
+                                        <tr>
+                                            <th scope="col">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" value=""
+                                                        id="checkDefault">
+                                                </div>
+                                            </th>
+                                            <th scope="col">ref id</th>
+                                            <th scope="col">name</th>
+                                            <th scope="col">assignment</th>
+                                            <th scope="col">attend</th>
+                                            <th scope="col">works</th>
+                                            <th scope="col">final</th>
+                                            <th scope="col">total</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="text-start">
+                                        <tr>
+                                            <th scope="row">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" value=""
+                                                        id="checkDefault">
+                                                </div>
+                                            </th>
+                                            <td>stu432101</td>
+                                            <td>ziad</td>
+                                            <td>armstrong</td>
+                                            <td><i class="fa-solid fa-check"></i></td>
+                                            <td>done</td>
+                                            <td>science</td>
+                                            <td>70%</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" value=""
+                                                        id="checkDefault">
+                                                </div>
+                                            </th>
+                                            <td>stu432101</td>
+                                            <td>ziad</td>
+                                            <td>armstrong</td>
+                                            <td><i class="fa-solid fa-check"></i></td>
+                                            <td>done</td>
+                                            <td>science</td>
+                                            <td>70%</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" value=""
+                                                        id="checkDefault">
+                                                </div>
+                                            </th>
+                                            <td>stu432101</td>
+                                            <td>ziad</td>
+                                            <td>armstrong</td>
+                                            <td><i class="fa-solid fa-check"></i></td>
+                                            <td>done</td>
+                                            <td>science</td>
+                                            <td>70%</td>
+                                        </tr>
+                                        <tr class="active">
+                                            <th scope="row">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" value=""
+                                                        id="checkDefault">
+                                                </div>
+                                            </th>
+                                            <td>stu432101</td>
+                                            <td>ziad</td>
+                                            <td>armstrong</td>
+                                            <td><i class="fa-solid fa-check"></i></td>
+                                            <td>done</td>
+                                            <td>science</td>
+                                            <td>70%</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" value=""
+                                                        id="checkDefault">
+                                                </div>
+                                            </th>
+                                            <td>stu432101</td>
+                                            <td>ziad</td>
+                                            <td>armstrong</td>
+                                            <td><i class="fa-solid fa-check"></i></td>
+                                            <td>done</td>
+                                            <td>science</td>
+                                            <td>70%</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" value=""
+                                                        id="checkDefault">
+                                                </div>
+                                            </th>
+                                            <td>stu432101</td>
+                                            <td>ziad</td>
+                                            <td>armstrong</td>
+                                            <td><i class="fa-solid fa-check"></i></td>
+                                            <td>done</td>
+                                            <td>science</td>
+                                            <td>70%</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" value=""
+                                                        id="checkDefault">
+                                                </div>
+                                            </th>
+                                            <td>stu432101</td>
+                                            <td>ziad</td>
+                                            <td>armstrong</td>
+                                            <td><i class="fa-solid fa-check"></i></td>
+                                            <td>done</td>
+                                            <td>science</td>
+                                            <td>70%</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" value=""
+                                                        id="checkDefault">
+                                                </div>
+                                            </th>
+                                            <td>stu432101</td>
+                                            <td>ziad</td>
+                                            <td>armstrong</td>
+                                            <td><i class="fa-solid fa-check"></i></td>
+                                            <td>done</td>
+                                            <td>science</td>
+                                            <td>70%</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" value=""
+                                                        id="checkDefault">
+                                                </div>
+                                            </th>
+                                            <td>stu432101</td>
+                                            <td>ziad</td>
+                                            <td>armstrong</td>
+                                            <td><i class="fa-solid fa-check"></i></td>
+                                            <td>done</td>
+                                            <td>science</td>
+                                            <td>70%</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" value=""
+                                                        id="checkDefault">
+                                                </div>
+                                            </th>
+                                            <td>stu432101</td>
+                                            <td>ziad</td>
+                                            <td>armstrong</td>
+                                            <td><i class="fa-solid fa-check"></i></td>
+                                            <td>done</td>
+                                            <td>science</td>
+                                            <td>70%</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" value=""
+                                                        id="checkDefault">
+                                                </div>
+                                            </th>
+                                            <td>stu432101</td>
+                                            <td>ziad</td>
+                                            <td>armstrong</td>
+                                            <td><i class="fa-solid fa-check"></i></td>
+                                            <td>done</td>
+                                            <td>science</td>
+                                            <td>70%</td>
+                                        </tr>
+
+                                    </tbody>
+
+
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="Pagin p-3 bg-white">
+                            <nav aria-label="Page navigation example">
+                                <ul class="pagination justify-content-center overflow-auto  ">
+                                    <li class="page-item ">
+                                        <a class="page-link"><i class="fa-solid fa-backward"></i></a>
+                                    </li>
+                                    <li class="page-item"><a class="page-link" href="#">1</a></li>
+                                    <li class="page-item"><a class="page-link" href="#">2</a></li>
+                                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                                    <li class="page-item"><a class="page-link" href="#">4</a></li>
+                                    <li class="page-item"><a class="page-link" href="#">5</a></li>
+                                    <li class="page-item"><a class="page-link" href="#">....</a></li>
+                                    <li class="page-item"><a class="page-link" href="#">10</a></li>
+                                    <li class="page-item">
+                                        <a class="page-link" href="#"><i class="fa-solid fa-forward"></i></a>
+                                    </li>
+                                </ul>
+                            </nav>
+                        </div>
+
+                    </div>
+                    <div class="col-xxl-3">
+                        <div class="details bg-white rounded-3 p-3 py-4">
+                            <div class="head text-start mb-3 mb-lg-0">
+                                <h2>student details</h2>
+                            </div>
+                            <div class="person-data text-start">
+                                <div class="data">
+                                    <span>ref id</span>
+                                    <p>stu432101f</p>
+                                </div>
+                                <div class="data">
+                                    <span>first name</span>
+                                    <p>ziad</p>
+                                </div>
+                                <div class="data">
+                                    <span>last name</span>
+                                    <p>ayman</p>
+                                </div>
+                                <div class="data">
+                                    <span>gender</span>
+                                    <p>male</p>
+                                </div>
+                                <div class="data d-flex flex-column mb-3">
+                                    <span>email</span>
+                                    <a href="#">ziadr276@gmail.com</a>
+                                </div>
+                                <div class="data address">
+                                    <span>address</span>
+                                    <p>no.11 tony ave shomolu lagos nigeria</p>
+                                </div>
+                                <div class="data">
+                                    <span>department</span>
+                                    <p>computer science</p>
+                                </div>
+                                <div class="data">
+                                    <span>class</span>
+                                    <p>c31</p>
+                                </div>
+                                <div class="data">
+                                    <span>date created</span>
+                                    <p>25/9/2021</p>
+                                </div>
+                                <div class="data status">
+                                    <span>student status</span>
+                                    <p>CURRENT</p>
+                                </div>
+                            </div>
+
+                            <div class="buttons d-flex gap-4 justify-content-around mt-3">
+                                <div class="button">
+                                    <a href="#">edit</a>
+                                </div>
+                                <div class="button">
+                                    <a href="#">delete</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+
+
+        <footer class="mt-5">
+            <div class="content text-center">
+                <p>@ AEA 2025</p>
+            </div>
+        </footer>
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

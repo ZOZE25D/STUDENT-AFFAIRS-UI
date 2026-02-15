@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Affairs Management System - Library-AddBook</title>
+    <link rel="icon" href="./images/favicon_clear.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/addbook.css">
+
+</head>
+
+<body>
+    <!-- Mobile Top Bar -->
+    <nav class="navbar bg-white d-lg-none px-3 shadow-sm">
+        <span class="fw-semibold">Add BOOK</span>
+        <button class="btn btn-outline-primary" data-bs-toggle="offcanvas" data-bs-target="#mobileSidebar">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </nav>
+
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar d-none d-lg-flex flex-column">
+        <div class="sidebar-header">
+            <h4 class="logo">AEA</h4>
+        </div>
+
+        <ul class="nav flex-column sidebar-menu">
+            <li class="nav-item"><a class="nav-link " href="./dashboard.html"><i class="fa-solid fa-grip"></i></i>
+                    Dashboard</a>
+            </li>
+            <li class="nav-item"><a class="nav-link active" href="./library.html"><i class="fa-solid fa-book"></i>
+                    Library</a></li>
+            <li class="nav-item"><a class="nav-link" href="./account.html"><i class="fa-solid fa-people-line"></i>
+                    Account</a></li>
+            <li class="nav-item"><a class="nav-link" href="#"><i
+                        class="fa-regular fa-calendar-check"></i></i>Attendance</a></li>
+            <li class="nav-item"><a class="nav-link" href="./payment.html"><i class="fa-regular fa-credit-card"></i></i> Payments</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#"><i class="fa-solid fa-book-journal-whills"></i>Courses</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="./schedule.html"><i class="fa-regular fa-clock"></i> Schedules</a></li>
+            <li class="nav-item"><a class="nav-link" href="#"><i class="fa-regular fa-envelope"></i> Emails</a></li>
+            <li class="nav-item"><a class="nav-link" href="./grades.html"><i class="fa-solid fa-award"></i> Grades</a></li>
+            <li class="nav-item"><a class="nav-link" href="#"><i class="fa-solid fa-bus-side"></i> Transport</a></li>
+            <li class="nav-item"><a class="nav-link" href="./event.html"><i class="fa-brands fa-eleventy"></i> Events</a></li>
+            <li class="nav-item"><a class="nav-link" href="./notes.html"><i class="fa-regular fa-note-sticky"></i> Notes</a></li>
+        </ul>
+
+        <div class="sidebar-footer mt-auto">
+            <a class="nav-link" href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+        </div>
+    </aside>
+
+    <!-- Mobile Offcanvas Sidebar -->
+    <div class="offcanvas offcanvas-start sidebar" tabindex="-1" id="mobileSidebar">
+        <div class="offcanvas-header sidebar-header">
+            <h4 class="logo">AEA</h4>
+            <button class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+
+        <div class="offcanvas-body p-0 d-flex flex-column">
+            <ul class="nav flex-column sidebar-menu">
+                <li class="nav-item">
+                    <a class="nav-link " href="./dashboard.html"><i class="fa-solid fa-grip"></i></i> Dashboard</a>
+                </li>
+                <li class="nav-item"><a class="nav-link active" href="./library.html"><i class="fa-solid fa-book"></i>
+                        Library</a></li>
+                <li class="nav-item"><a class="nav-link" href="./account.html"><i class="fa-solid fa-people-line"></i>
+                        Account</a>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="#"><i class="fa-regular fa-calendar-check"></i></i>
+                        Attendance</a></li>
+                <li class="nav-item"><a class="nav-link" href="./payment.html"><i class="fa-regular fa-credit-card"></i></i>
+                        Payments</a></li>
+                <li class="nav-item"><a class="nav-link" href="#"><i class="fa-solid fa-book-journal-whills"></i>
+                        Courses</a></li>
+                <li class="nav-item"><a class="nav-link" href="./schedule.html"><i class="fa-regular fa-clock"></i> Schedules</a></li>
+                <li class="nav-item"><a class="nav-link" href="#"><i class="fa-regular fa-envelope"></i> Emails</a></li>
+                <li class="nav-item"><a class="nav-link" href="./grades.html"><i class="fa-solid fa-award"></i> Grades</a></li>
+                <li class="nav-item"><a class="nav-link" href="#"><i class="fa-solid fa-bus-side"></i> Transport</a>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="./event.html"><i class="fa-brands fa-eleventy"></i> Events</a></li>
+                <li class="nav-item"><a class="nav-link" href="./notes.html"><i class="fa-regular fa-note-sticky"></i> Notes</a>
+                </li>
+            </ul>
+
+            <div class="sidebar-footer mt-auto">
+                <a class="nav-link" href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- header -->
+
+    <header class="py-4 pe-4">
+        <div class="content d-flex justify-content-between align-items-center flex-wrap">
+            <!-- welcome-text -->
+            <div class="welcome-text w-75 m-auto  text-center mb-4 mb-lg-0">
+                <p>Welcome to <span>akhbar el youm academy</span></p>
+            </div>
+
+
+            <!-- language&user -->
+            <div class="lang-user d-flex  gap-5">
+                <div class="lang">
+                    <p><i class="fa-solid fa-globe"></i> english</p>
+                </div>
+                <div class="user">
+                    <i class="fa-regular fa-user"></i>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+
+
+    <div class="wrapper">
+
+        <div class="inner">
+            <div class="info bg-white p-4 rounded-3 ">
+                <div class="head mb-3">
+                    <h3>book information</h3>
+                    <div class="box container p-3 rounded-3">
+                        <p>This is place holder text. The basic dialog for modals should contain only valuable and
+                            relevant information. Simplify dialogs by removing unnecessary elements or content that does
+                            not support user tasks. If you find that the number of required elements for your design are
+                            making the dialog excessively large, then try a different design solutionThis is place
+                            holder text. The basic dialog for modals should contain only valuable and relevant
+                            information. Simplify dialogs by removing unnecessary elements or content that does not
+                            support user tasks. If you find that the number of required elements for your design are
+                            making the dialog excessively large, then try a different design solution. </p>
+                    </div>
+                </div>
+                <div class="content ">
+                    <div class="container text-center">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <div class="mb-3 text-start">
+                                    <label for="formGroupExampleInput" class="form-label">Book Name</label>
+                                    <input type="text" class="form-control" id="formGroupExampleInput"
+                                        placeholder="Book Name">
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="mb-3 text-start">
+                                    <label for="formGroupExampleInput" class="form-label">course Name</label>
+                                    <input type="text" class="form-control" id="formGroupExampleInput"
+                                        placeholder="course Name">
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="mb-3 text-start">
+                                    <label for="formGroupExampleInput" class="form-label">Doctor Name</label>
+                                    <input type="text" class="form-control" id="formGroupExampleInput"
+                                        placeholder="Doctor Name">
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="mb-3 text-start">
+                                    <label for="formGroupExampleInput" class="form-label">Year</label>
+                                    <input type="text" class="form-control" id="formGroupExampleInput"
+                                        placeholder="2025">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="buttons bg-white p-4 rounded-3 mt-3 d-md-flex justify-content-end gap-4 ">
+                <a href="#">save</a>
+                <a href="#">reset</a>
+            </div>
+        </div>
+
+
+
+
+
+
+        <footer class="mt-5 pt-5 ">
+            <div class="content text-center">
+                <p>@ AEA 2025</p>
+            </div>
+        </footer>
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

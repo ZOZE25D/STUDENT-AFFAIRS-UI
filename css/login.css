@@ -1,0 +1,141 @@
+@font-face {
+    font-family: "roberto";
+    src: url(../fonts/RobotoCondensed-VariableFont_wght.ttf);
+}
+
+
+body{
+    font-family: "roberto";
+}
+
+:root{
+    --main-color: #031a37;
+}
+
+
+.login{
+    background-image: url(../images/login-bg.jpg);
+    height: 100dvh;
+    background-size: 100% 100%;
+}
+
+.login .content{
+    background-image: url(../images/form-bg.jpg);
+    height: 60dvh;
+    padding: 50px 20px;
+    background-size: cover;
+    box-shadow: 1px 1px 10px #888888;
+}
+
+
+.login .content .head h1{
+    font-size: 40px;
+    color: #EF6330;
+    font-weight: 800;
+    letter-spacing: 0.2rem;
+}
+
+.login .content .inputs form {
+    background-color: var(--main-color);
+}
+
+.login .content .inputs .form-control{
+    background-color: unset;
+    border-radius: 0;
+    -webkit-border-radius: 0;
+    -moz-border-radius: 0;
+    -ms-border-radius: 0;
+    -o-border-radius: 0;
+    border: unset;
+    border-bottom: 2px solid #888888;
+    color: #999999;
+}
+
+.login .content .inputs .form-control:focus{
+    box-shadow: unset;
+    /* border: unset; */
+    border-bottom: 2px solid #4489ce;
+    
+}
+
+
+
+
+.form-control::placeholder{
+    padding-left: 0;
+    color: #888888;
+}
+.login .content .inputs{
+    position: relative;
+}
+.login .content .inputs .icon{
+    width: 50px;
+    height: 50px;
+    color: #fff;
+    border: 3px solid #fff;
+    background-color: var(--main-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+    -moz-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    -o-transform: translate(-50%, -50%);
+    transition: 0.5s all;
+    -webkit-transition: 0.5s all;
+    -moz-transition: 0.5s all;
+    -ms-transition: 0.5s all;
+    -o-transition: 0.5s all;
+    cursor: pointer;
+}
+
+.login .content .inputs .icon:hover{
+    background-color: #EF6330;
+}
+
+.login .content .inputs a.forget{
+    text-decoration: none;
+    color: #999999;
+    transition: 0.5s all;
+    -webkit-transition: 0.5s all;
+    -moz-transition: 0.5s all;
+    -ms-transition: 0.5s all;
+    -o-transition: 0.5s all;
+}
+
+.login .content .inputs a.forget:hover{
+    color: #EF6330;
+}
+
+.login .content .inputs .button a{
+    text-decoration: none;
+    background-color: #EF6330;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 800;
+    display: block;
+    text-align: center;
+    padding: 10px 20px;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+    transition: 0.5s all;
+    -webkit-transition: 0.5s all;
+    -moz-transition: 0.5s all;
+    -ms-transition: 0.5s all;
+    -o-transition: 0.5s all;
+}
+
+.login .content .inputs .button a:hover{
+    background-color: #1C3D50;
+}
